@@ -1,6 +1,6 @@
 {
   "name": "@mapconductor/react-icons-jp",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "Japanese map glyphs for MapConductor",
   "main": "./dist/index.js",
   "module": "./dist/index.mjs",
